@@ -15,5 +15,6 @@
     "2.png"
   ],
   "fullDescription": "Save Fasteners in STEP format.",
+  "stepFile": "M12x55_grip30mm.step",
   "features": []
 }

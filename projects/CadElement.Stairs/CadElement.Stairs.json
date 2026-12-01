@@ -13,7 +13,8 @@
   "screenshots": [
     "1.png",
     "2.png",
-    "3.png"
+    "3.png",
+    "4.png"
   ],
   "fullDescription": "Build stairs with platform anf handrails.",
   "stepFile": "stairs.asm.step",

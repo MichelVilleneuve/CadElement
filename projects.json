@@ -2,6 +2,7 @@
   "projects": [
     "CadElement.Deck",
     "CadElement.Drawing",
+    "CadElement.Fasteners",
     "CadElement.Ladders",
     "CadElement.Stairs"
   ]

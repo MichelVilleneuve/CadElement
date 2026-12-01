@@ -1,0 +1,19 @@
+﻿{
+  "folder": "CadElement.Fasteners",
+  "name": "CadElement.Fasteners",
+  "type": "Visual Studio (C#/WPF)",
+  "description": "Save Fasteners in STEP format.",
+  "date": "2026-12-01",
+  "github": "https://github.com/michelvilleneuve/CadElement.Fasteners",
+  "thumbnail": "thumbnail.png",
+  "tech": [
+    "C#",
+    "WPF"
+  ],
+  "screenshots": [
+    "1.png",
+    "2.png"
+  ],
+  "fullDescription": "Save Fasteners in STEP format.",
+  "features": []
+}

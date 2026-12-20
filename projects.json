@@ -3,6 +3,7 @@
     "CadElement.Deck",
     "CadElement.Drawing",
     "CadElement.Fasteners",
+    "CadElement.Floor",
     "CadElement.Ladders",
     "CadElement.Stairs"
   ]

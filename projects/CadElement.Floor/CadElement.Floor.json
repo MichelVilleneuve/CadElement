@@ -1,0 +1,23 @@
+﻿{
+  "folder": "CadElement.Floor",
+  "name": "CadElement.Floor",
+  "type": "Visual Studio (C#/WPF)",
+  "description": "Plan-Driven Multibody Generator",
+  "date": "2026-12-15",
+  "github": "https://github.com/michelvilleneuve/CadElement.Floor",
+  "thumbnail": "thumbnail.png",
+  "tech": [
+    "C#",
+    "WPF"
+  ],
+  "screenshots": [
+    "1.png",
+    "2.png",
+    "3.png",
+    "4.png",
+    "5.png",
+    "6.png"
+  ],
+  "fullDescription": "Plan-Driven Multibody Generator",
+  "features": []
+}

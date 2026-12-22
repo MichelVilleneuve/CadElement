@@ -2,7 +2,7 @@
   "folder": "CadElement.Drawing",
   "name": "CadElement.Drawing",
   "type": "Visual Studio (C#/WPF)",
-  "description": "Drawings",
+  "description": "Technical Drawings CAD",
   "date": "2026-11-28",
   "github": "https://github.com/michelvilleneuve/CadElement.Drawing",
   "thumbnail": "thumbnail.png",
@@ -14,6 +14,6 @@
     "1.png",
     "2.png"
   ],
-  "fullDescription": "STEP file format Drawings",
+  "fullDescription": "Create technical drawings of STEP file.",
   "features": []
 }
